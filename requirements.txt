@@ -1,0 +1,17 @@
+# Core numerical stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+tqdm>=4.65
+
+# Deep learning
+torch>=2.0
+
+# Signal-processing helpers used by experimental utilities
+PyWavelets>=1.4
+vmdpy>=0.2
+
+# Notebook / optional analysis helpers
+notebook>=7.0
+onnxruntime>=1.16

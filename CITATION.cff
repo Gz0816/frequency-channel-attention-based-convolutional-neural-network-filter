@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "FCACNN source code"
+authors:
+  - family-names: Wang
+    given-names: Senyuan
+  - family-names: Liu
+    given-names: Shijie
+  - family-names: He
+    given-names: Xin
+  - family-names: Tang
+    given-names: Guoliang
+  - family-names: Zhu
+    given-names: Shouzheng
+  - family-names: Yang
+    given-names: Shicheng
+  - family-names: Li
+    given-names: Chunlai
+  - family-names: Wang
+    given-names: Jianyu
+preferred-citation:
+  type: article
+  title: "Mid-infrared methane standoff sensor using a frequency channel attention based convolutional neural network filter"
+  authors:
+    - family-names: Wang
+      given-names: Senyuan
+    - family-names: Liu
+      given-names: Shijie
+    - family-names: He
+      given-names: Xin
+    - family-names: Tang
+      given-names: Guoliang
+    - family-names: Zhu
+      given-names: Shouzheng
+    - family-names: Yang
+      given-names: Shicheng
+    - family-names: Li
+      given-names: Chunlai
+    - family-names: Wang
+      given-names: Jianyu
+  journal: "Sensors and Actuators B: Chemical"
+  volume: 419
+  year: 2024
+  doi: "10.1016/j.snb.2024.136371"

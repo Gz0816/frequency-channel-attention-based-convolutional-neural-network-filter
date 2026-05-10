@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Data and generated artifacts
+data_npy/*.npy
+!data_npy/.gitkeep
+outputs/
+results_img_kan/
+*_plots/
+*_loss.png
+vmd_cache*.npy
+
+# Model exports / checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Avoid redistributing publisher PDFs unless the license permits it
+*.pdf
